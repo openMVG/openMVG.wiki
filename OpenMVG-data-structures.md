@@ -14,4 +14,8 @@ The `PairWiseMatches` data structure is used to store index of corresponding fea
 
 Notes:
 - `SfM_data/Views` are unique, while `Intrinsics`, `Poses` can be shared.
-- This `SfM_Data` structure IO can be JSON/XML/BINARY to ease interoperability with your own tools or PLY (Output only) for visualization.
+- This `SfM_Data` structure IO can be JSON/XML/BINARY to ease interoperability with your tools or PLY (Output only) for visualization.
+
+OpenMVG pipelines are articulated around two main concepts:
+- Abstract Data Provider for regions & matches
+- Abstract Processing Engines
