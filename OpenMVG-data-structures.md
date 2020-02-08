@@ -36,3 +36,6 @@ OpenMVG pipelines are articulated around two main concepts:
   - `ReconstructionEngine`
 
 This API allows to easily implement new pipeline and use any data format that a user wants to leverage.
+
+Here an overview of OpenMVG data structures, data provider, binaries and pipeline system:
+![image](https://user-images.githubusercontent.com/3235050/74092692-6fc80100-4a7c-11ea-9636-9b4e077e51b7.png)
