@@ -17,5 +17,11 @@ Notes:
 - This `SfM_Data` structure IO can be JSON/XML/BINARY to ease interoperability with your tools or PLY (Output only) for visualization.
 
 OpenMVG pipelines are articulated around two main concepts:
-- Abstract Data Provider for regions & matches
+- Abstract Data Providers
+  - `Features_provider`
+  - `Regions_Provider`
+  - `Matches_Provider`
 - Abstract Processing Engines
+  - `ReconstructionEngine`
+
+This API allows to easily implement new pipeline and use any data format that a user wants to leverage.
