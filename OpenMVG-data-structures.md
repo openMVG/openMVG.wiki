@@ -6,6 +6,17 @@ The `SfM_data` data structure is a generic container used to store relationships
 - `Poses` camera extrinsic parameters
 - `Landmarks` 3D Structure (3D points and their visibility information)
 
+```
+struct SfM_Data
+{
+  Views views;           /// refenrece to the used images (each image link to a pose and intrinsic camera id)
+  Poses poses;           /// poses data (indexed by view.id_pose)
+  Intrinsics intrinsics; /// intrinsics camera data (indexed by view.id_intrinsic)
+  Landmarks structure;   /// Structure (3D points with their 2D observations)
+...
+};
+```
+
 The `Regions` data structure is a generic container used to store image descriptions:
 - Features (point-based)
 - Descriptors (could be a vector of scalars or binary values)
