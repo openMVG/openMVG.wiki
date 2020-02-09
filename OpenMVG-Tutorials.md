@@ -1,3 +1,3 @@
 Using OpenMVG:
-- Run Structure from Motion on your image dataset
+- [Run OpenMVG on your image dataset](https://github.com/openMVG/openMVG/wiki/OpenMVG-on-your-image-dataset)
 - ...
