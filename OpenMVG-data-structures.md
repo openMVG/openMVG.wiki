@@ -9,7 +9,7 @@ The `SfM_data` data structure is a generic container used to store relationships
 ```
 struct SfM_Data
 {
-  Views views;           /// refenrece to the used images (each image link to a pose and intrinsic camera id)
+  Views views;           /// reference to the used images (each image link to a pose and intrinsic camera id)
   Poses poses;           /// poses data (indexed by view.id_pose)
   Intrinsics intrinsics; /// intrinsics camera data (indexed by view.id_intrinsic)
   Landmarks structure;   /// Structure (3D points with their 2D observations)
@@ -37,5 +37,5 @@ OpenMVG pipelines are articulated around two main concepts:
 
 This API allows to easily implement new pipeline and use any data format that a user wants to leverage.
 
-Here an overview of OpenMVG data structures, data provider, binaries and pipeline system:
-![image](https://user-images.githubusercontent.com/3235050/74092692-6fc80100-4a7c-11ea-9636-9b4e077e51b7.png)
+Here an overview of OpenMVG data structures, data providers, binaries and pipeline system:
+![image](https://user-images.githubusercontent.com/3235050/74096882-86407d80-4ab9-11ea-8c6a-f8443381dabf.png)
