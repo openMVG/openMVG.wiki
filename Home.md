@@ -10,11 +10,16 @@ You will find multiple resources to discover OpenMVG and how to use it for your 
 
 OpenMVG provides an end-to-end 3D reconstruction from images framework compounded of 3 layers:
 
-- **Libraries** that contain the core logic implementation and algorithms implementation that anyone can reuse in his code.
-- **Binaries** that provide easy access to important steps necessary to build a pipeline.
-- **Pipelines** that chain multiple binaries to solve structure from motion problem starting from images.
+- **Libraries** contains the core logic implementation and algorithms implementation that anyone can reuse in his code.
+- **Binaries** provides easy access to important steps necessary to build a pipeline.
+- **Pipelines** that chain multiple binaries to solve structure from motion problems starting from images.
 
 In order to let you discover OpenMVG we invite you to read the following sections:
 - [OpenMVG Data Structures](https://github.com/openMVG/openMVG/wiki/OpenMVG-data-structures)
 - [OpenMVG tutorials](https://github.com/openMVG/openMVG/wiki/OpenMVG-Tutorials)
+
+- [Slide deck - Know more about OpenMVG](https://docs.google.com/presentation/d/1eEd12oUeKRckuymHHfauclpc62QGpGRI67B02wcKA0I/edit?usp=sharing)
+
+
+
 
