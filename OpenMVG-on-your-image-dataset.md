@@ -49,9 +49,9 @@ Here a description of the main binaries that are used in those Python pipelines:
 ## Structure-from-Motion specific methods
 |Tasks| Description |
 |:-| :-|
-|`openMVG_main_IncrementalSfM`| Start the reconstruction from 2-view and sequentially adding the remaining view.|
-|`openMVG_main_IncrementalSfM2`| Start the reconstruction from 2 or n-view and sequentially adding the remaining view. This pipeline is faster than `openMVG_main_IncrementalSfM` but less accurate.|
-|`openMVG_main_GlobalSfM`| Compute relative motion between pair or images and then use motion averaging to solve all the camera poses at the same time. |
+|`openMVG_main_SfM --sfm_engine INCREMENTAL`| Start the reconstruction from 2-view and sequentially adding the remaining view.|
+|`openMVG_main_SfM --sfm_engine INCREMENTALV2`| Start the reconstruction from 2 or n-view and sequentially adding the remaining view. This pipeline is faster than `openMVG_main_IncrementalSfM` but less accurate.|
+|`openMVG_main_SfM --sfm_engine GLOBAL`| Compute relative motion between pairs or images and then use motion averaging to solve all the camera poses at the same time. |
 |`openMVG_main_ComputeStructureFromKnownPoses`| Retrieve the structure of the scene (point cloud) where the camera locations are known by either triangulating the matches or looking for corresponding points along the epipolar lines. |
 
 ## Localization
